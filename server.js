@@ -15,7 +15,7 @@ app.post("/generate", async (req, res) => {
         const response = await fetch("https://api.deepai.org/api/text-generator", {
             method: "POST",
             headers: {
-                "Api-Key": f9e55b69-7599-4af2-bc5a-286b3072986d,
+                "Api-Key": DEEPAI_KEY,
                 "Content-Type": "application/x-www-form-urlencoded"
             },
             body: new URLSearchParams({ text: prompt })
